@@ -12,7 +12,7 @@ There are certainly more points that you need to consider when programming defen
 
 The syntax of the `Rcall_check` program is as follows:
 
-    [pkgname>=ver] [pkgname>=ver] [...] , rversion(ver)
+    Rcall_check [pkgname>=ver] [pkgname>=ver] [...] , rversion(ver)
 
 
 #### Example
