@@ -1,3 +1,5 @@
 - [Rcall Homepage](http://www.haghish.com/packages/Rcall.php)
-- [Tutorials]()
+- Modes
+  - [Console](https://github.com/haghish/Rcall/wiki/console)  
+- Tutorials
   - [Rcall_check](https://github.com/haghish/Rcall/wiki/Rcall_check)  
