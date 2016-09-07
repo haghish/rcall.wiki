@@ -1,3 +1,7 @@
+<a href="haghish.com/packages/Rcall.php"><img src="https://github.com/haghish/Rcall/blob/master/Documentation/Rcall.png" align="left" width="140" hspace="10" vspace="6"></a> 
+
+---
+
 - [Rcall Homepage](http://www.haghish.com/packages/Rcall.php)
 - Modes
   - [interactive](https://github.com/haghish/Rcall/wiki/interactive)  
