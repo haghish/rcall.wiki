@@ -1,4 +1,4 @@
-<a href="haghish.com/packages/Rcall.php"><img src="https://github.com/haghish/Rcall/blob/master/Documentation/Rcall.png" width="240" hspace="10" vspace="6"></a> 
+<a href="haghish.com/packages/Rcall.php"><img src="https://github.com/haghish/Rcall/blob/master/Documentation/Rcall.png" width="240"></a> 
 
 ---
 
