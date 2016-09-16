@@ -1,0 +1,1 @@
+__`Rcall`__ establishes communication between Stata and R through files created by a specific format. 
