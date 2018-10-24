@@ -2,7 +2,7 @@
 
 ---
 
-- [Rcall Homepage](http://www.haghish.com/packages/Rcall.php)
+- [rcall Homepage](http://www.haghish.com/packages/Rcall.php)
 - Modes
   - [interactive](https://github.com/haghish/Rcall/wiki/interactive)  
   - [Console](https://github.com/haghish/Rcall/wiki/console) 
@@ -10,5 +10,5 @@
   - [sync](https://github.com/haghish/Rcall/wiki/sync)   
 - [Ado program examples](https://github.com/haghish/Rcall/wiki/ado)    
 - Engine
-  - [Rcall_check](https://github.com/haghish/Rcall/wiki/Rcall_check)  
+  - [rcall_check](https://github.com/haghish/Rcall/wiki/Rcall_check)  
   - [call_return](https://github.com/haghish/Rcall/wiki/call_return)
