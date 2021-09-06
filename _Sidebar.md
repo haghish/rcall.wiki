@@ -1,6 +1,7 @@
 - [[rcall_check]]
 
 __Syntax__
+- [[Functions]]
 - [[Subcommands]]
 
 
