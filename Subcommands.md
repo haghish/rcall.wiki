@@ -14,4 +14,3 @@ table below:
 | describe   | returns the R version and paths to R, RProfile, and Rhistory                                        |
 | history    | opens __Rhistory.do__ in do-file editor which stores the history of the interactive R session       |
 | site       | opens __rprofile.site__ in do-file editor which is used for customizing R when is called from Stata |
-|            |                                                                                                     |
